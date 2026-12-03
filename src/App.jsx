@@ -248,7 +248,7 @@ const App = () => {
                   id: 3,
                   title: "Oracle AI Vector Search 2025 Certified Professional",
                   issuer: "Oracle University",
-                  badgeImage: "https://media.licdn.com/dms/image/v2/D4E2DAQFltX4_7cAwOA/profile-treasury-document-images_1280/B4EZ300_AjIwAU-/1/1777929033302?e=1797465600&v=beta&t=2uofZC0zX7k284oS01er5wUyJODAIME-bl5NTBPRRHA",
+                  badgeImage: "https://i.postimg.cc/9M2SMT5K/GENAIPRO.gif",
                   url: "https://catalog-education.oracle.com/ords/certview/sharebadge?id=3FCB14896D74C6DB1C57CCD73F024248417724AB3489E54A2443A718D9F311B9",
                   date: "December 2025"
                 },
