@@ -168,6 +168,15 @@ const App = () => {
               </h2>
               <div className="w-24 h-1 bg-blue-500 mx-auto"></div>
             </div>
+            
+            {/* Foto Vertical responsiva y animada */}
+            <div className="flex justify-center mb-8 px-4">
+              <img
+                src="https://i.postimg.cc/28W0fDTw/portfolio.png"
+                alt="Foto de Pedro Mencías"
+                className="w-64 sm:w-72 md:w-80 h-80 sm:h-96 rounded-2xl object-cover object-top shadow-lg border-2 border-blue-500 transition-transform duration-300 hover:scale-[1.02]"
+              />
+            </div>
 
             <div className="bg-blue-50/80 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-800 rounded-xl p-6 mb-6 backdrop-blur-sm">
               <h3 className="text-xl font-semibold text-blue-800 dark:text-blue-300 mb-3">
@@ -315,7 +324,7 @@ const App = () => {
             </div>
           </div>
 
-            <div className="text-center pt-6">
+            <div className="flex flex-wrap justify-center gap-4 pt-6">
               <a 
                 href="https://github.com/Charran78" 
                 target="_blank" 
@@ -406,7 +415,7 @@ const App = () => {
           <div className="text-center space-y-8 py-8">
             <div className="relative">
               <h1 className="text-5xl md:text-6xl font-extrabold text-gray-800 dark:text-gray-200 mb-6">
-                , soy <span className="text-blue-500">Pedro</span>
+               Hola, soy <span className="text-blue-500">Pedro</span>
               </h1>
               <div className="w-32 h-1 bg-blue-500 mx-auto mb-8"></div>
               {/* Foto de perfil responsiva y animada */}
@@ -421,7 +430,7 @@ const App = () => {
             </div>
             
             <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto leading-relaxed">
-              <span className="inline-block text-blue-500 font-semibold text-2xl md:text-2xl leading-tight break-words w-full text-center my-2">Oracle Cloud Infrastructure 2025 Generative AI Professional</span>
+              <span className="inline-block text-blue-500 font-semibold text-2xl md:text-2xl leading-tight break-words w-full text-center my-2">Oracle Cloud Infrastructure 2025 Generative AI & Vector Search Professional</span>
               Con experiencia práctica en LLMs, RAG, Arquitecturas IA Enterprise.
               Apasionado por crear soluciones de
               <span className="text-blue-500 font-semibold"> IA local </span> 
