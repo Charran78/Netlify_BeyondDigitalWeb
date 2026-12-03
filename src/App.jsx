@@ -31,19 +31,19 @@ const projectsData = [
   },
   {
     id: 2, 
-    title: 'D&D Solo Adventure with AI',
-    description: 'Motor de juego de rol con Dungeon Master por IA local. Python, Ollama, SQLite, Pygame.',
-    githubUrl: 'https://github.com/Charran78/ROL',
-    technologies: ['Python', 'Ollama', 'SQLite', 'Pygame', 'Gradio'],
-    imageUrl: 'https://raw.githubusercontent.com/Charran78/ROL/refs/heads/main/demo.gif' // ejemplo
+    title: 'Automated SLM Fine-Tuning Tool Local/Remoto',
+    description: 'Pipeline automatizado para hacer fine-tuning (SFT + LoRA/QLoRA) de modelos de lenguaje pequeños (SLM) , exportar el resultado a GGUF cuantizado y registrarlo automáticamente en Ollama.',
+    githubUrl: 'https://github.com/Charran78/Automated-SLM-Fine-Tuning-Tool/tree/feature/remote-training',
+    technologies: ['Python', 'Ollama', 'SLMs', 'SFT + LoRA/QLoRA', 'Kaggle'],
+    imageUrl: 'https://github.com/Charran78/Automated-SLM-Fine-Tuning-Tool/raw/master/images/LOGO.png' // ejemplo
   },
   {
     id: 3,
-    title: 'Asistente de IA Local',
-    description: 'Interfaz creada en Gradio para la interacción con Modelos de LLM de Ollama',
-    githubUrl: 'https://github.com/Charran78/asistente-ia-local/',
-    technologies: ['Python', 'Gradio', 'Ollama'],
-    imageUrl: 'https://raw.githubusercontent.com/Charran78/asistente-ia-local/refs/heads/main/demo.gif' // ejemplo
+    title: 'Curso de Fine-Tuning SLMs Local y Remoto',
+    description: 'Curso interactivo en español para aprender a especializar modelos pequeños y ejecutarlos localmente con Ollama.',
+    githubUrl: 'https://charran78.github.io/Curso-Fine-Tuning-SLMs-Local-y-Remoto/',
+    technologies: ['JavaScript', 'HTML', 'CSS'],
+    imageUrl: 'https://i.postimg.cc/Z5bdr9gd/2Cartel-curso.png' // ejemplo
   },
   {
     id: 4,
@@ -52,6 +52,22 @@ const projectsData = [
     githubUrl: 'https://github.com/Charran78/QA_Curator_Dataset_ML_IA_Creator_Espanol',
     technologies: ['React', 'GeminiApi', 'Ollama'],
     imageUrl: 'https://i.postimg.cc/B63y6D9d/qademo1.gif' // ejemplo
+  },
+  {
+    id: 5,
+    title: 'Hot Metal Flaw Detector',
+    description: 'Prototipo Android de inspección visual en tiempo real. CameraX captura la imagen; OpenCV resalta regiones oscuras de alto contraste como candidatas a anomalía. APK en Releases.',
+    githubUrl: 'https://github.com/Charran78/hot-metal-flaw-detector',
+    technologies: ['Kotlin', 'OpenCV', 'CameraX'],
+    imageUrl: 'https://i.ytimg.com/vi/a2fDmRgsY1o/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDbbhLBrAoJthN_LNezhzeqoNsPfQ' // ejemplo
+  },
+  {
+    id: 6,
+    title: 'Debt Tech Remover · VS Code Extension',
+    description: 'No programes con un esclavo digital, construye con un Senior Partner directamente en tu editor. Gobernanza agnóstica y blindaje arquitectónico para cualquier stack. Disponible en el Market Oficial y en VSX',
+    githubUrl: 'https://github.com/Charran78/Debt_Tech_Remover_VScode_extension_v0.1.0',
+    technologies: ['TypeScript', 'JavaScript', 'HTML'],
+    imageUrl: 'https://i.postimg.cc/DfjcXNLd/DTR11.png' // ejemplo
   },
 ];
 
