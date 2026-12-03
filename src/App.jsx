@@ -246,8 +246,40 @@ const App = () => {
                 },
                 {
                   id: 3,
+                  title: "Oracle AI Vector Search 2025 Certified Professional",
+                  issuer: "Oracle University",
+                  badgeImage: "https://media.licdn.com/dms/image/v2/D4E2DAQFltX4_7cAwOA/profile-treasury-document-images_1280/B4EZ300_AjIwAU-/1/1777929033302?e=1797465600&v=beta&t=2uofZC0zX7k284oS01er5wUyJODAIME-bl5NTBPRRHA",
+                  url: "https://catalog-education.oracle.com/ords/certview/sharebadge?id=3FCB14896D74C6DB1C57CCD73F024248417724AB3489E54A2443A718D9F311B9",
+                  date: "December 2025"
+                },
+                {
+                  id: 4,
+                  title: "AI Security & Governance",
+                  issuer: "Securiti",
+                  badgeImage: "https://i.postimg.cc/tRhMvfrm/securiti.png",
+                  url: "https://education.securiti.ai/verification/14AB88A77-14AB888E6-13F372245",
+                  date: "May 2026"
+                },
+                {
+                  id: 5,
+                  title: "Foundations of Project Management",
+                  issuer: "Coursera / Google",
+                  badgeImage: "https://i.postimg.cc/J7b2YgTg/logo-google.png",
+                  url: "https://coursera.org/share/474e2f703db814ff82d4f6211b57a938",
+                  date: "October 2026"
+                },
+                {
+                  id: 6,
+                  title: "Starting a Successful Project",
+                  issuer: "Coursera / Google",
+                  badgeImage: "https://i.postimg.cc/J7b2YgTg/logo-google.png",
+                  url: "https://coursera.org/share/efae8e6a8b40fb2f103fb77b4a17f78c",
+                  date: "October 2026"
+                },
+                {
+                  id: 7,
                   title: "Python Avanzado",
-                  issuer: "Cursa - FreeCodeCamp",
+                  issuer: "Cursa / FreeCodeCamp",
                   badgeImage: "https://i.postimg.cc/W3VK3rLH/PYY2.gif",
                   url: "https://cursa.app/es/mi-certificado/cert0b1d5b3b1ffa8d9fd26ae6bda3b73ae6",
                   date: "September 2025"
