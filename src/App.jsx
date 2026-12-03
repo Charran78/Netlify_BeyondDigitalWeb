@@ -1,7 +1,7 @@
 // Componente principal migrado desde portafolio.jsx
 
 import { useState, useEffect } from 'react';
-import { Github, Linkedin, Mail, User, Home } from 'lucide-react';
+import { Github, Linkedin, Mail, User, Home, FileText } from 'lucide-react';
 
 // SVG BuyMeACoffee
 const BuyMeACoffee = ({ size = 40, className = "" }) => (
@@ -325,6 +325,15 @@ const App = () => {
                 <Github size={20} />
                 Ver mi GitHub
               </a>
+              <a 
+                href="https://drive.google.com/file/d/1dn8fVee1fCLYbTnlSDUSqeuWWW3nKtLM/view?usp=sharing" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-gray-800/90 dark:bg-gray-700/90 text-white rounded-lg hover:bg-gray-700 dark:hover:bg-gray-600 transition-colors duration-300 backdrop-blur-sm"
+              >
+                <FileText size={20} />
+                Ver mi Curriculum
+              </a>
             </div>
           </div>
         );
@@ -335,6 +344,16 @@ const App = () => {
             <h2 className="text-4xl font-bold text-gray-800 dark:text-gray-200">
               Contáctame
             </h2>
+            <div className="w-32 h-1 bg-blue-500 mx-auto mb-8"></div>
+
+            {/* Banner responsivo y animado */}
+            <div className="flex justify-center mb-8 px-4">
+              <img
+              src="https://i.postimg.cc/k5JXpHhP/yo-banner.png"
+              alt="Banner de Pedro Mencías"
+              className="w-full max-w-4xl h-48 sm:h-64 md:h-80 rounded-xl object-cover object-left shadow-lg border-2 border-blue-500 transition-transform duration-300 hover:scale-[1.02]"
+              />
+            </div>
             
             <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
               ¿Tienes un proyecto? No me digas que es difícil, dime que es interesante
@@ -387,7 +406,7 @@ const App = () => {
           <div className="text-center space-y-8 py-8">
             <div className="relative">
               <h1 className="text-5xl md:text-6xl font-extrabold text-gray-800 dark:text-gray-200 mb-6">
-                Hola, soy <span className="text-blue-500">Pedro</span>
+                , soy <span className="text-blue-500">Pedro</span>
               </h1>
               <div className="w-32 h-1 bg-blue-500 mx-auto mb-8"></div>
               {/* Foto de perfil responsiva y animada */}
