@@ -2,10 +2,7 @@
  * ⚠️  REQUISITO — en tailwind.config.js:
  *     darkMode: 'class'
  *
- *     Si usas Tailwind v4, en tu CSS principal:
- *     @custom-variant dark (&:where(.dark, .dark *));
- *
- * (Opcional, evita el "flash" de tema al cargar) en index.html antes de React:
+ * (Opcional, evita el "flash" de tema al cargar) en public/index.html antes de React:
  * <script>
  *   (function(){
  *     const s = localStorage.getItem('theme');
@@ -13,6 +10,12 @@
  *     document.documentElement.classList.toggle('dark', d);
  *   })();
  * </script>
+ *
+ * ── Para el Evaluador IA ──────────────────────────────────
+ * Necesitas:
+ *   1. Variable de entorno GROQ_API_KEY en Netlify (NO marcar "secreto")
+ *   2. netlify/functions/evaluate-cv.js (proxy seguro a Groq)
+ *   3. src/components/CVEvaluator.jsx (interfaz de usuario)
  */
 
 import { useState, useEffect } from 'react';
@@ -21,13 +24,20 @@ import {
   Sun, Moon, ExternalLink, ArrowRight, Download,
   Sparkles, Code2, Database, Award,
 } from 'lucide-react';
+import CVEvaluator from './components/CVEvaluator';
 
 /* ============================================================
  *  i18n — ES por defecto
  * ============================================================ */
 const translations = {
   es: {
-    nav: { inicio: 'Inicio', proyectos: 'Proyectos', bio: 'Bio', contacto: 'Contacto' },
+    nav: {
+      inicio: 'Inicio',
+      proyectos: 'Proyectos',
+      evaluador: 'Evaluador IA',
+      bio: 'Bio',
+      contacto: 'Contacto',
+    },
     hero: {
       badge: 'Disponible para proyectos de IA & Automatización',
       titleLead: 'Hola, soy',
@@ -61,9 +71,16 @@ const translations = {
     footer: { location: 'Hecho en Asturias, España', rights: 'Todos los derechos reservados' },
     themeToggle: { toLight: 'Activar modo claro', toDark: 'Activar modo oscuro' },
     langToggle: 'Switch to English',
+    newBadge: 'nuevo',
   },
   en: {
-    nav: { inicio: 'Home', proyectos: 'Projects', bio: 'About', contacto: 'Contact' },
+    nav: {
+      inicio: 'Home',
+      proyectos: 'Projects',
+      evaluador: 'AI Evaluator',
+      bio: 'About',
+      contacto: 'Contact',
+    },
     hero: {
       badge: 'Available for AI & Automation projects',
       titleLead: "Hi, I'm",
@@ -97,6 +114,7 @@ const translations = {
     footer: { location: 'Made in Asturias, Spain', rights: 'All rights reserved' },
     themeToggle: { toLight: 'Switch to light mode', toDark: 'Switch to dark mode' },
     langToggle: 'Cambiar a Español',
+    newBadge: 'new',
   },
 };
 
@@ -268,6 +286,7 @@ const metrics = [
 const tabs = [
   { id: 'inicio', labelKey: 'inicio', icon: Home },
   { id: 'proyectos', labelKey: 'proyectos', icon: Github },
+  { id: 'evaluador', labelKey: 'evaluador', icon: Sparkles, isNew: true },
   { id: 'bio', labelKey: 'bio', icon: User },
   { id: 'contacto', labelKey: 'contacto', icon: Mail },
 ];
@@ -384,6 +403,10 @@ const App = () => {
   /* ---------- Render de secciones ---------- */
   const renderContent = () => {
     switch (activeTab) {
+      /* ============ EVALUADOR IA ============ */
+      case 'evaluador':
+        return <CVEvaluator lang={lang} />;
+
       /* ============ PROYECTOS ============ */
       case 'proyectos':
         return (
@@ -724,6 +747,19 @@ const App = () => {
                 <Download size={16} /> {t.hero.ctaSecondary}
               </a>
             </div>
+
+            {/* CTA secundario al evaluador IA */}
+            <div className="pt-4">
+              <button
+                onClick={() => setActiveTab('evaluador')}
+                className="inline-flex items-center gap-2 text-xs text-[var(--ink-muted)] underline decoration-dotted underline-offset-4 transition-colors hover:text-[var(--accent)]"
+              >
+                <Sparkles size={12} />
+                {lang === 'es'
+                  ? 'O deja que la IA evalúe mi CV →'
+                  : 'Or let AI audit my CV →'}
+              </button>
+            </div>
           </div>
         );
     }
@@ -738,13 +774,13 @@ const App = () => {
         {/* Nav sticky en una sola fila */}
         <nav className="sticky top-4 z-50 mx-auto mb-10 flex items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--bg-elevated)] px-2 py-2 shadow-sm">
           <div className="flex flex-1 items-center gap-1 overflow-x-auto">
-            {tabs.map(({ id, labelKey, icon: Icon }) => {
+            {tabs.map(({ id, labelKey, icon: Icon, isNew }) => {
               const active = activeTab === id;
               return (
                 <button
                   key={id}
                   onClick={() => setActiveTab(id)}
-                  className={`flex items-center gap-2 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200 ${
+                  className={`relative flex items-center gap-2 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200 ${
                     active
                       ? 'bg-[var(--accent)] text-white shadow-sm'
                       : 'text-[var(--ink-muted)] hover:bg-[var(--bg-card)] hover:text-[var(--ink)]'
@@ -752,6 +788,17 @@ const App = () => {
                 >
                   <Icon size={15} />
                   {t.nav[labelKey]}
+                  {isNew && (
+                    <span
+                      className={`ml-1 rounded-full px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider ${
+                        active
+                          ? 'bg-white/20 text-white'
+                          : 'bg-[var(--accent)] text-white'
+                      }`}
+                    >
+                      {t.newBadge}
+                    </span>
+                  )}
                 </button>
               );
             })}
