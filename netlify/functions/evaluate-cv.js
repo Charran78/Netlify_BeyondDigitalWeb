@@ -47,7 +47,7 @@ Sé directo, constructivo y específico. No inventes experiencia que no esté en
         Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        model: 'llama-3.3-70b-versatile', // buen equilibrio calidad/velocidad en free tier
+        model: 'openai/gpt-oss-20b', // buen equilibrio calidad/velocidad en free tier
         messages: [
           { role: 'system', content: systemPrompt },
           { role: 'user', content: `CV a analizar:\n\n${cvText}` },
