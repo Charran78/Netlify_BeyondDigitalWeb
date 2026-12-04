@@ -6,7 +6,7 @@ import {
 
 // ---------- CV real de Pedro (editable por el visitante) ----------
 const PEDRO_CV = `Pedro Mencías
-Técnico de Sistemas · Desarrollador IA Local
+Técnico de Sistemas · Desarrollador IA Local/Cloud
 Asturias, España
 
 EXPERIENCIA
@@ -42,12 +42,12 @@ const copy = {
   es: {
     title: 'Deja que la IA audite mi perfil',
     subtitle:
-      'Demo real: Llama 3.3 70B en Groq analiza mi CV en unos 10 segundos y me pone nota. Sin filtros, sin trampa. El veredicto es lo que la IA ve, no lo que yo quiero oír.',
+      'Demo real: GPT-OSS 120B en Groq analiza mi CV en unos 10 segundos y me pone nota. Sin filtros, sin trampa. El veredicto es lo que la IA ve, no lo que yo quiero oír.',
     cvLabel: 'CV de Pedro Mencías',
     cvHint: 'Editable — puedes modificarlo antes de analizar',
     run: 'Analizar con IA',
-    running: 'Llama 3.3 70B está evaluando…',
-    privacy: '~10 s · Llama 3.3 70B vía Groq · no se guarda tu CV ni el resultado',
+    running: 'GPT-OSS 120B está evaluando…',
+    privacy: '~10 s · GPT-OSS 120B vía Groq · no se guarda tu CV ni el resultado',
     switchToOwn: '¿Prefieres probar con otro CV?',
     backToMine: '← Volver a evaluar mi CV',
     uploadTitle: 'Arrastra tu CV aquí o haz clic para subirlo',
@@ -73,12 +73,12 @@ const copy = {
   en: {
     title: 'Let AI audit my profile',
     subtitle:
-      'Real demo: Llama 3.3 70B on Groq analyzes my CV in about 10 seconds and scores it. No filters, no tricks. The verdict is what the AI sees, not what I want to hear.',
+      'Real demo: GPT-OSS 120B on Groq analyzes my CV in about 10 seconds and scores it. No filters, no tricks. The verdict is what the AI sees, not what I want to hear.',
     cvLabel: "Pedro Mencías' CV",
     cvHint: 'Editable — you can tweak it before analyzing',
     run: 'Analyze with AI',
-    running: 'Llama 3.3 70B is evaluating…',
-    privacy: '~10s · Llama 3.3 70B via Groq · your CV and the result are not stored',
+    running: 'GPT-OSS 120B is evaluating…',
+    privacy: '~10s · GPT-OSS 120B via Groq · your CV and the result are not stored',
     switchToOwn: 'Would you rather test with a different CV?',
     backToMine: '← Back to my CV',
     uploadTitle: 'Drag your CV here or click to upload',
